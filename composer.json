@@ -1,0 +1,15 @@
+{
+    "name": "hailq/05-composer-contains-jar",
+    "autoload": {
+        "psr-4": {
+            "Hailq\\05ComposerContainsJar\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Le Quoc Hai",
+            "email": "lequochai26@gmail.com"
+        }
+    ],
+    "require": {}
+}
