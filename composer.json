@@ -1,0 +1,15 @@
+{
+    "name": "hailq/19-composer-vendor-jar-excluded",
+    "autoload": {
+        "psr-4": {
+            "Hailq\19ComposerVendorJarExcluded\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Le Quoc Hai",
+            "email": "lequochai26@gmail.com"
+        }
+    ],
+    "require": {}
+}
